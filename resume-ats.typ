@@ -1,6 +1,6 @@
 #import "lib/data.typ"
 #import "lib/components.typ"
-#set page(paper: "us-letter", margin: (top: 0.75in))
+#set page(paper: "us-letter", margin: (top: 0.5in, bottom: 0.5in, left: 0.5in, right: 0.5in))
 #set text(font: "Comic Neue")
 #set line(stroke: (cap: "round"))
 
@@ -36,6 +36,13 @@
     link("tel:" + data.about-me.phone),
   ),
   components.icon-text(
+    "linkedin",
+    link(
+      "https://linkedin.com/in/" + data.about-me.linktree,
+      "linkedin.com/in/" + data.about-me.linkedin,
+    ),
+  ),
+  components.icon-text(
     "linktree",
     link(
       "https://linktr.ee/" + data.about-me.linktree,
@@ -45,11 +52,12 @@
 )
 
 #text(size: 24pt, weight: "bold", font: "Comic Relief", data.about-me.name)\
+#v(0.25em)
 // Render the about-me section
 #about-me-data.join({
-  h(0.5em)
+  h(0.25em)
   sym.dot
-  h(0.5em)
+  h(0.25em)
 })
 
 = Education
@@ -71,9 +79,10 @@
       ] else []
 
       components.cv-event(
-        education.location,
+        education.pursuing,
         subtitle: [GPA: #fmt-gpa(education.gpa.value)/#fmt-gpa(education.gpa.of)],
         date: education.date,
+        location: education.location,
         body,
       )
     })
