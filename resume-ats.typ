@@ -74,7 +74,7 @@
     .educations
     .map(education => {
       let body = if "courses" in education and education.courses.len() > 0 [
-        === Relavant Coursework
+        === Relevant Coursework
         #education.courses.map(course => course.title).join(", ")
       ] else []
 

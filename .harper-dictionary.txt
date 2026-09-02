@@ -17,6 +17,7 @@ WinForms
 about-me
 about-me-schema
 educations-schema
+linkedin
 linktree
 professional-experiences-schema
 projects-schema
