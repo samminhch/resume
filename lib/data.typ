@@ -31,24 +31,24 @@
 ///   `EE` (Electrical Engineering), `Frontend`, `Backend`, `DevOps`, `Docs`,
 ///   `Web`.
 #let skills = (
-  (title: "AngularJS", tags: ("IT", "Frontend")),
-  (title: "ServiceNow", tags: ("IT", "Frontend")),
-  (title: "Blazor", tags: ("IT", "Frontend")),
-  (title: "HTML/CSS", tags: ("IT", "Frontend")),
-  (title: "Typescript", tags: ("IT", "Frontend")),
-  (title: "Playwright", tags: ("IT", "CE", "Frontend")),
-  (title: "Teamcenter Active Workspace", tags: ("IT", "Frontend")),
-  (title: "Excel", tags: ("IT", "Docs", "Frontend")),
-  (title: "LaTeX", tags: ("Docs", "Frontend")),
-  (title: "Typst", tags: ("Docs", "Frontend")),
-  (title: "C/C++", tags: ("IT", "CE", "Backend")),
-  (title: "Java", tags: ("IT", "CE", "Backend")),
-  (title: "Python", tags: ("IT", "CE", "Backend")),
-  (title: "Arduino", tags: ("IT", "CE", "Backend")),
-  (title: "PlatformIO", tags: ("IT", "CE", "Backend")),
-  (title: "NixOS", tags: ("IT", "CE", "DevOps")),
-  (title: "Azure DevOps", tags: ("IT", "CE", "DevOps")),
-  (title: "GitHub", tags: ("IT", "CE", "DevOps")),
+  (title: "AngularJS", tags: ("framework", "IT")),
+  (title: "ServiceNow", tags: ("tool", "IT")),
+  (title: "Blazor", tags: ("framework", "IT")),
+  (title: "HTML/CSS", tags: ("language", "IT")),
+  (title: "TypeScript", tags: ("language", "IT")),
+  (title: "Playwright", tags: ("tool", "IT")),
+  (title: "Teamcenter Active Workspace", tags: ("framework", "IT")),
+  (title: "Excel", tags: ("tool", "IT", "CE")),
+  (title: "LaTeX", tags: ("language",)),
+  (title: "Typst", tags: ("language",)),
+  (title: "C/C++", tags: ("language",)),
+  (title: "Java", tags: ("language",)),
+  (title: "Python", tags: ("language",)),
+  (title: "Arduino", tags: ("framework",)),
+  (title: "PlatformIO", tags: ("framework",)),
+  (title: "NixOS", tags: ("tool",)),
+  (title: "Azure DevOps", tags: ("tool",)),
+  (title: "GitHub", tags: ("tool",)),
 )
 
 /// Educational history, ordered from most recent to earliest.
@@ -123,7 +123,7 @@
         maintenance after handoff with minimal ramp-off
       - Created and successfully deployed a custom *Teamcenter Active Workspace*
         button through the team's *ServiceNow* change-request workflow,
-        delivering a frontend customization while adhering to established
+        delivering a frontend customization while adhering to establish
         change-management processes.
     ],
   ),
@@ -164,9 +164,9 @@
       - Fixed UI and backend bugs alongside intern teammate for an in-house AI
         chat application released to employees in an MVP state.
       - Developed *Blazor* front-end features that are used daily by employees,
-        such as adding a *Markdown* rendering pipeline to imrpove the usability
-        of the live appplication.
-      - Built controversial history support end-to-end with intern teammate, a
+        such as adding a *Markdown* rendering pipeline to improve the usability
+        of the live application.
+      - Built conversational history support end-to-end with intern teammate, a
         *Blazor* front-end with a *C\# ASP.NET Core* backend interfacing with
         *CosmosDB*, enabling users to persist and revisit past conversations.
     ],
@@ -181,7 +181,7 @@
       end: datetime(day: 1, month: 5, year: 2023),
     ),
     description: [
-      - Contribute to the full-stack modernization of a legacy PHP web
+      - Contributed to the full-stack modernization of a legacy PHP web
         application, migrating the frontend to *AngularJS* and the backend to
         *ASP.NET Core Web API* with a *SQL* server database.
       - Assisted in rewriting the frontend using *AngularJS*, *HTML*, *CSS*,
@@ -213,7 +213,7 @@
     description: [
       Designing and maintaining a *flake-based* NixOS configuration with
       modular *NixOS* and *Home Manager* modules, custom overlays, and
-      *Agenix* secrets management, enabling fully reproducible system
+      secrets management, enabling fully reproducible system
       builds across hardware.
     ],
   ),
@@ -223,6 +223,9 @@
 #let about-me = valkyrie.parse(about-me, schema.about-me-schema)
 #let skills = valkyrie.parse(skills, schema.skills-schema)
 #let educations = valkyrie.parse(educations, schema.educations-schema)
-#let professional-experiences = valkyrie.parse(professional-experiences, schema.professional-experiences-schema)
+#let professional-experiences = valkyrie.parse(
+  professional-experiences,
+  schema.professional-experiences-schema,
+)
 #let projects = valkyrie.parse(projects, schema.projects-schema)
 

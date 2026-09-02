@@ -1,7 +1,7 @@
 #import "lib/data.typ"
 #import "lib/components.typ"
 #set page(paper: "us-letter", margin: (top: 0.75in))
-#set text(font: "Fredoka")
+#set text(font: "Comic Neue")
 #set line(stroke: (cap: "round"))
 
 #show heading: header => {
@@ -44,14 +44,13 @@
   ),
 )
 
-#text(size: 24pt, weight: "bold", data.about-me.name)\
+#text(size: 24pt, weight: "bold", font: "Comic Relief", data.about-me.name)\
 // Render the about-me section
 #about-me-data.join({
   h(0.5em)
   sym.dot
   h(0.5em)
 })
-#line(length: 100%)
 
 = Education
 
@@ -128,11 +127,11 @@
   data.skills.filter(skill => tag in skill.tags).map(skill => skill.title).join(", ")
 }
 
-=== Frontend
-#list-skills("Frontend")
+=== Languages
+#list-skills("language")
 
-=== Backend
-#list-skills("Backend")
+=== Tools
+#list-skills("tool")
 
-=== DevOps
-#list-skills("DevOps")
+=== Frameworks
+#list-skills("framework")

@@ -1,18 +1,16 @@
 {
   pkgs,
-  lib,
-  config,
-  inputs,
   ...
 }:
 {
   packages = with pkgs; [
     yaml-language-server
+    harper
 
     # Fonts
     font-awesome_7
     maple-mono.NF
-    (google-fonts.override { fonts = [ "Fredoka" ]; })
+    (google-fonts.override { fonts = [ "Fredoka" "Comic Relief" "Comic Neue" ]; })
   ];
   languages = {
     typst = {
@@ -27,7 +25,7 @@
     };
   };
   tasks = {
-    "dev:preview:ats".exec = "tinymist preview resume-ats.typ";
-    "dev:preview:fancy".exec = "tinymist preview resume-fancy.typ";
+    "watch:ats".exec = "typst watch resume-ats.typ build/resume-ats.pdf";
+    "watch:fancy".exec = "typst watch resume-fancy.typ build/resume-fancy.pdf";
   };
 }

@@ -3,8 +3,14 @@
 
 #import "schemas.typ"
 
+/// - icon-name (str): a fontawesome icon name
+/// -> content
 #let icon(icon-name) = fa-icon(icon-name, solid: true)
-#let icon-text(icon-name, content) = [#icon(icon-name) #content]
+
+/// - icon-name (str): a fontawesome icon name
+/// - body (content): render an icon and body next to one another
+/// -> content
+#let icon-text(icon-name, body) = [#icon(icon-name) #body]
 
 /// - title (str): The title of the resume event
 /// - subtitle (str, content, none): The subtitle of the resume event
@@ -73,5 +79,5 @@
     result += linebreak() + block(above: 0pt, body)
   }
   // Render the cv event + a new line
-  block(result)
+  block(result, breakable: false)
 }
