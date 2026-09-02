@@ -4,6 +4,7 @@
 }:
 {
   packages = with pkgs; [
+    lazygit
     yaml-language-server
     harper
 
