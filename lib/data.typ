@@ -63,6 +63,20 @@
 #let educations = (
   (
     location: "University of Texas at Dallas",
+    pursuing: "M.S. Computer Engineering",
+    gpa: (value: 3.72, of: 4.0),
+    date: (
+      start: datetime(day: 5, month: 1, year: 2026),
+      end: datetime(day: 9, month: 5, year: 2028),
+    ),
+    courses: (
+      (title: "VLSI Design", tags: ("CE", "EE")),
+      (title: "Computer Architecture", tags: ("CE", "EE", "IT")),
+      (title: "Embedded Systems", tags: ("CE", "EE", "IT")),
+    ),
+  ),
+  (
+    location: "University of Texas at Dallas",
     pursuing: "B.S. Computer Engineering",
     gpa: (value: 3.72, of: 4.0),
     date: (
@@ -71,21 +85,22 @@
     ),
     courses: (
       (title: "Datastructures and Algorithms", tags: ("CE", "Web", "IT")),
+      (title: "Software Engineering", tags: ("CE", "Web", "IT")),
       (title: "Electrical Network Analysis", tags: ("CE", "EE")),
       (title: "Computer Architecture", tags: ("CE", "EE", "IT")),
       (title: "Embedded Systems", tags: ("CE", "EE", "IT")),
       (title: "Digital Signal Processing", tags: ("CE", "EE")),
     ),
   ),
-  (
-    location: "University of Texas at Arlington",
-    pursuing: "Dual Credit",
-    gpa: (value: 4.0, of: 4.0),
-    date: (
-      start: datetime(day: 20, month: 8, year: 2021),
-      end: datetime(day: 20, month: 5, year: 2023),
-    ),
-  ),
+  // (
+  //   location: "University of Texas at Arlington",
+  //   pursuing: "Dual Credit",
+  //   gpa: (value: 4.0, of: 4.0),
+  //   date: (
+  //     start: datetime(day: 20, month: 8, year: 2021),
+  //     end: datetime(day: 20, month: 5, year: 2023),
+  //   ),
+  // ),
 )
 
 /// Professional work experience, ordered from most recent to earliest.
